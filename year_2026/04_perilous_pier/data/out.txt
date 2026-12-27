@@ -1,0 +1,9 @@
+test.txt
+--------
+Part 1: 31
+Part 2: 16
+
+in.txt
+------
+Part 1: 8101
+Part 2: 1628
