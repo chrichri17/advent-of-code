@@ -5,6 +5,7 @@ venv
 
 
 ## Ignore files using for quick testing and submissions
-solution.py
+solution*.py
+!solution.template.py
 in.txt
-/test.txt
+/test*.txt
